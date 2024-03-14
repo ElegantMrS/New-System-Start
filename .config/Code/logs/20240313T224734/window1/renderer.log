@@ -1,0 +1,23 @@
+2024-03-13 22:47:39.229 [info] Started local extension host with pid 189169.
+2024-03-13 22:47:39.321 [info] Started initializing default profile extensions in extensions installation folder. file:///home/danzan13/.vscode/extensions
+2024-03-13 22:47:40.163 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/danzan13/.vscode/extensions
+2024-03-13 22:47:43.383 [info] [perf] Render performance baseline is 71ms
+2024-03-13 22:50:52.990 [error] Cancelled: Canceled
+    at ie.B (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:28456)
+    at async ie.z (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:25333)
+    at async ie.getExtensions (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:22267)
+    at async Y.getExtensions (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2941:12529)
+    at async ve.Gc (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2877:24913)
+    at async ve.Pc (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2877:27577)
+    at async ve.mc (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2877:14515)
+    at async vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2877:12817
+2024-03-13 22:51:11.483 [error] Cancelled: Canceled
+    at ie.B (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:28456)
+    at async ie.z (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:25333)
+    at async ie.z (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:26277)
+    at async ne (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:24336)
+    at async ie.query (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:781:24557)
+    at async Y.queryGallery (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2941:12106)
+    at async ee.Cc (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2877:22903)
+    at async ee.mc (vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2877:14515)
+    at async vscode-file://vscode-app/snap/code/155/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2877:12817

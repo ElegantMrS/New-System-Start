@@ -1,0 +1,17 @@
+2024-03-13 22:49:10.344 [info] Log level: Info
+2024-03-13 22:49:10.344 [info] Validating found git in: "git"
+2024-03-13 22:49:10.344 [info] Using git "2.34.1" from "git"
+2024-03-13 22:49:10.344 [info] > git rev-parse --show-toplevel [20ms]
+2024-03-13 22:49:10.344 [info] fatal: not a git repository (or any of the parent directories): .git
+2024-03-13 22:49:10.346 [info] > git rev-parse --show-toplevel [4ms]
+2024-03-13 22:49:10.346 [info] fatal: not a git repository (or any of the parent directories): .git
+2024-03-13 22:49:10.356 [info] > git rev-parse --show-toplevel [3ms]
+2024-03-13 22:49:10.356 [info] fatal: not a git repository (or any of the parent directories): .git
+2024-03-13 22:49:10.367 [info] > git rev-parse --show-toplevel [3ms]
+2024-03-13 22:49:10.367 [info] fatal: not a git repository (or any of the parent directories): .git
+2024-03-13 22:49:10.376 [info] > git rev-parse --show-toplevel [3ms]
+2024-03-13 22:49:10.376 [info] fatal: not a git repository (or any of the parent directories): .git
+2024-03-13 22:49:10.386 [info] > git rev-parse --show-toplevel [3ms]
+2024-03-13 22:49:10.386 [info] fatal: not a git repository (or any of the parent directories): .git
+2024-03-13 22:49:10.394 [info] > git rev-parse --show-toplevel [3ms]
+2024-03-13 22:49:10.394 [info] fatal: not a git repository (or any of the parent directories): .git
